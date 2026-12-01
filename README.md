@@ -1,0 +1,1 @@
+Useless invention pitch for make.fun bounty u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7: "The Solar Umbrella: opens only on sunny days, folds in the rain, and charges your phone exclusively during thunderstorms. Investors call it visionary; meteorologists call it a kite."
